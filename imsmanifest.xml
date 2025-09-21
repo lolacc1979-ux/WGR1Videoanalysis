@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6NS3oRDYvin" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="EN">Team Beginnings in 
+Apple TV’s Ted Lasso</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="EN">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="EN">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="EN">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="EN">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="EN">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="EN">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="EN">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Team_Beginnings_in_
+Apple_TV’s_Ted_Lasso_ORG">
+    <organization identifier="Team_Beginnings_in_
+Apple_TV’s_Ted_Lasso_ORG">
+      <title>Team Beginnings in 
+Apple TV’s Ted Lasso</title>
+      <item identifier="Team_Beginnings_in_Apple_TV’s_Ted_Lasso_SCO" isvisible="true" identifierref="__6NS3oRDYvin_RES">
+        <title>Team Beginnings in 
+Apple TV’s Ted Lasso</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6NS3oRDYvin_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6XlQDigJff3_80.jpg" />
+      <file href="mobile/6MfB8RrXUVB_RA9FFD1.png" />
+      <file href="mobile/6o4vg5pZEYy_RA9FFD1.png" />
+      <file href="story_content/631KvEg9PId_44100_48_0.mp3" />
+      <file href="story_content/5csHd7V3jPQ_captions.js" />
+      <file href="mobile/5Xdr72UoLH5_RA9FFD1.png" />
+      <file href="mobile/67fbykYeAsS.png" />
+      <file href="mobile/6ZF1RZHcaC6.png" />
+      <file href="mobile/6KlpBwzAxgb.png" />
+      <file href="mobile/66ePjemJktj.png" />
+      <file href="mobile/6p7NexxFPsZ.png" />
+      <file href="mobile/5qGF4aDdlK6_RA9FFD1.png" />
+      <file href="mobile/5oST4UpERxo.png" />
+      <file href="mobile/6laFbxqQNMv_RA9FFD1.png" />
+      <file href="mobile/6MfB8RrXUVB.png" />
+      <file href="mobile/6lQw7NX7vbt_80_P_0_0_2048_1149.jpg" />
+      <file href="story_content/6OkI4FNUFRD_44100_48_0.mp3" />
+      <file href="story_content/6SaRzmvAS73_captions.js" />
+      <file href="mobile/5rp5aYnCRhK_80.jpg" />
+      <file href="story_content/6mmyw3d8xjS_44100_48_0.mp3" />
+      <file href="story_content/6AD7tETHZpg_captions.js" />
+      <file href="mobile/5bmCjHRDYHs.png" />
+      <file href="story_content/5cWd0EJyONX_44100_48_0.mp3" />
+      <file href="story_content/5d3ssHgZOpI_captions.js" />
+      <file href="story_content/video_6aqZQofi2PY_5_48_474x304.mp4" />
+      <file href="mobile/6kK1rowg4dR_R3B3C3D.png" />
+      <file href="story_content/5nVWkFgVWnN_44100_48_0.mp3" />
+      <file href="story_content/6H1Euj7ORzU_captions.js" />
+      <file href="story_content/video_61FuEdFTGnX_5_48_474x304.mp4" />
+      <file href="story_content/5yFSVymagwW_44100_48_0.mp3" />
+      <file href="story_content/6N1rj0fdQtP_captions.js" />
+      <file href="story_content/video_5r0xbgOMzkL_5_48_474x304.mp4" />
+      <file href="story_content/6Dr3dfLkMPZ_44100_48_0.mp3" />
+      <file href="story_content/6Bh6vuTZ3TX_captions.js" />
+      <file href="mobile/5Uiz8KRzSoI_P_546_0_1065_960.gif" />
+      <file href="story_content/6PUUMP2IkB4_44100_48_0.mp3" />
+      <file href="story_content/5hETdK7lbq6_captions.js" />
+      <file href="mobile/6ENEaShPc6j_P_113_0_1506_960.gif" />
+      <file href="story_content/6Okz2CMJXon_44100_48_0.mp3" />
+      <file href="story_content/6nA8gpS5IqD_captions.js" />
+      <file href="mobile/6Q2ftMlshSl_80_P_0_176_2048_923.jpg" />
+      <file href="mobile/6Vq3rQSu45O_80_P_0_131_2020_912.jpg" />
+      <file href="mobile/5Vne7jseT2o_80_P_0_452_1889_855.jpg" />
+      <file href="story_content/6MtYhjJ9pq9_44100_48_0.mp3" />
+      <file href="story_content/6n0pAIWue0b_captions.js" />
+      <file href="story_content/5hzu2F61wo0_44100_48_0.mp3" />
+      <file href="story_content/5lc5843zSPf_captions.js" />
+      <file href="mobile/63QChrftPGT_80.jpg" />
+      <file href="mobile/62kEZQOayln_RA9FFD1.png" />
+      <file href="mobile/65lvRoMQSeZ_RA9FFD1.png" />
+      <file href="story_content/6eAE6mxiKdX_44100_48_0.mp3" />
+      <file href="story_content/5fnNYB7YMDw_captions.js" />
+      <file href="mobile/6oyVoC8v6E6_80.jpg" />
+      <file href="story_content/68caq6dH1Aj_44100_48_0.mp3" />
+      <file href="story_content/6J51ASXL54l_captions.js" />
+      <file href="mobile/5q9LP4edNbz_80_P_106_0_456_458.jpg" />
+      <file href="story_content/6F8h9cUquVd_44100_48_0.mp3" />
+      <file href="story_content/5yBS1JhFPBu_captions.js" />
+      <file href="story_content/5eIsX333uXt_44100_48_0.mp3" />
+      <file href="story_content/5YRJOzEduFK_captions.js" />
+      <file href="mobile/6FKh2eSpVhE_80.jpg" />
+      <file href="story_content/6QO0L9AS84S_44100_48_0.mp3" />
+      <file href="story_content/5ZaqoylIpcZ_captions.js" />
+      <file href="story_content/video_5WCSzwkinGi_5_48_960x484.mp4" />
+      <file href="mobile/5nNdfb494Ew_P_75_0_414_447.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/txt__default_5hQfKiXpOGr.png" />
+      <file href="mobile/txt__default_Selected_5hQfKiXpOGr.png" />
+      <file href="mobile/txt__default_Hover_5hQfKiXpOGr.png" />
+      <file href="mobile/txt__default_Hover_Selected_5hQfKiXpOGr.png" />
+      <file href="mobile/txt__default_5ZK6FeZzvO6.png" />
+      <file href="mobile/txt__default_Selected_5ZK6FeZzvO6.png" />
+      <file href="mobile/txt__default_Hover_5ZK6FeZzvO6.png" />
+      <file href="mobile/txt__default_Hover_Selected_5ZK6FeZzvO6.png" />
+      <file href="mobile/txt__default_5fIM0IGxuQ2.png" />
+      <file href="mobile/txt__default_Selected_5fIM0IGxuQ2.png" />
+      <file href="mobile/txt__default_Hover_5fIM0IGxuQ2.png" />
+      <file href="mobile/txt__default_Hover_Selected_5fIM0IGxuQ2.png" />
+      <file href="mobile/Slide5pI61cmgL4m.jpg" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5iWCiThZMLd.js" />
+      <file href="html5/data/js/5p8DkZompbW.js" />
+      <file href="html5/data/js/5We8zGAhuhR.js" />
+      <file href="html5/data/js/5XCNlRCdrEa.js" />
+      <file href="html5/data/js/5Zv6Nvww1Yp.js" />
+      <file href="html5/data/js/6GrliUMHoPX.js" />
+      <file href="html5/data/js/6JwV2x5uMmB.js" />
+      <file href="html5/data/js/6ocqd5bJFDH.js" />
+      <file href="html5/data/js/6rHNSAMelM4.js" />
+      <file href="html5/data/js/6RwPQe38DVD.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
